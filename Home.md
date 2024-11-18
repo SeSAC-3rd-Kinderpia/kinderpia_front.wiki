@@ -1,8 +1,6 @@
 # Kinderpia_front 프로젝트 개요
 
 ![image](https://github.com/user-attachments/assets/268aa27c-f1da-4a2c-8eca-ebb656a43084)
- 
-* 프로젝트의 목적과 주요 기능
 
 * 사용된 주요 기술 스택 : Node.js, TypeScript, React, Sass, stomp.js
 * 라이브 데모 링크 : http://ec2-3-38-150-41.ap-northeast-2.compute.amazonaws.com/
