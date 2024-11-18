@@ -62,9 +62,31 @@
 - 캘린더 형태의 모임 일정 관리
 
 ## 💻 기술 스택
-- [React](https://reactjs.org/)
-- [Next.js](https://nextjs.org/)
-- [TypeScript](https://www.typescriptlang.org/)
+- 클라이언트 앱
+
+  언어 : TypeScript
+
+  프레임워크 : React.js
+
+  스타일 : Sass
+
+  라이브러리 : sweetalert2, react-calendar, sockjs-client, react-joyride, react-redux
+
+- 관리자 앱
+
+  언어 : TypeScript
+
+  프레임워크 : React.js
+
+  스타일 : tailwindcss, sass
+
+  라이브러리 : react-chartjs-2
+
+- Naver API 통신용 Express.js 서버
+
+  언어 : TypeScript
+
+  프레임워크 : Express.js
 
 ## 📁 프로젝트 구조
 ```
