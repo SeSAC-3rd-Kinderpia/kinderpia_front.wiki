@@ -3,7 +3,7 @@
 ![image](https://github.com/user-attachments/assets/268aa27c-f1da-4a2c-8eca-ebb656a43084)
 * 프로젝트 주제 : “아이와 함께하는 문화생활 모임 킨더피아에 어서오세요”
 * 프로젝트 기간 : 2024.10.21 (월) ~ 11.08 (금)
-* 사용된 주요 기술 스택 : Node.js, TypeScript, React, Sass, stomp.js
+* 주요 기술 스택 : Node.js, TypeScript, React, Sass, stomp.js
 * 라이브 데모 링크 : http://ec2-3-38-150-41.ap-northeast-2.compute.amazonaws.com/
 
 ## 📚 목차
